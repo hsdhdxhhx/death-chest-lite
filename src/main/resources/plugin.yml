@@ -1,0 +1,23 @@
+name: DeathChestLite
+version: '${version}'
+main: io.github.hsdhdxhhx.deathchest.DeathChestLitePlugin
+api-version: '1.21'
+description: Places a protected container holding player drops on death.
+author: hsdhdxhhx
+
+commands:
+  deathchest:
+    description: Manage DeathChestLite configuration.
+    usage: /deathchest reload
+    permission: deathchest.admin
+
+permissions:
+  deathchest.use:
+    description: Allows a death chest to be created when the player dies.
+    default: true
+  deathchest.bypass:
+    description: Allows opening or breaking other players' protected death chests.
+    default: op
+  deathchest.admin:
+    description: Allows reloading the DeathChestLite configuration.
+    default: op

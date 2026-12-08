@@ -1,0 +1,17 @@
+# Container block type: BARREL or CHEST
+container-type: BARREL
+
+# Seconds other players are prevented from opening or breaking the chest (0 to disable)
+protection-seconds: 300
+
+# Seconds before the chest expires and is removed (0 to disable automatic expiration)
+expire-seconds: 1800
+
+# Whether to drop remaining items on the ground when a chest expires
+drop-items-on-expire: true
+
+# Maximum search radius when finding a safe block near the death location
+search-radius: 5
+
+# Worlds where death chests will not be created
+disabled-worlds: []
